@@ -1,0 +1,1406 @@
+canonical_identifier: bkk:krp/KR6v0416/v1
+canonical_location: https://kanripo.org/bkk/KR6v0416/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 房山雲居寺石經──經文、題記、碑銘等拓片之選輯
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/B/B26/B26n0146.xml
+    old_id: B26n0146
+  edition:
+    short: bkk
+editions:
+- short: 補編
+  label: 補編
+  source_xml_id: wit.orig
+- short: B
+assets:
+  parts:
+  - {seq: 1, filename: KR6v0416_001.yaml, hash: 'sha256:d282baf5603c9b039f8b557d698a4a968cc5ea5f9fb2cf3f053561c8626a8241'}
+  - {seq: 2, filename: KR6v0416_002.yaml, hash: 'sha256:e59b8e6049a4f696ffe9b25c58879ed2b4a8aa52c538099d6837107b0282aa07'}
+  - {seq: 3, filename: KR6v0416_003.yaml, hash: 'sha256:7fc96e89c7b2a6af8ab5e8c9cc3df88ef98b58a538175987fbb22f9786c0e96a'}
+  - {seq: 4, filename: KR6v0416_004.yaml, hash: 'sha256:81b17b97eb3c8578fe2cdc5daa4ed0f7380268b48aad3b21215b382a76e77cc6'}
+  - {seq: 5, filename: KR6v0416_005.yaml, hash: 'sha256:c83868f4dc96e962adc5215560ce0bf8ab498d0ccdc49211bbaf599797900da3'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR6v0416_001.markers.yaml, hash: 'sha256:8a6962d482880dd5041ffa6ea2d8dd6a8afd3ffbd6c7f4afb3002bef351f5dbd'}
+  - {seq: 2, role: markers, filename: assets/KR6v0416_002.markers.yaml, hash: 'sha256:ff3a8247aad076e6013fc9a8e150e60c2f4ff5e6b1c483d59deb07a68c5cf848'}
+  - {seq: 3, role: markers, filename: assets/KR6v0416_003.markers.yaml, hash: 'sha256:4a1c18ebf636dcec8ecc46c5ab0b271bd4f7a5e17a5f21fac10999b6a398c2d7'}
+  - {seq: 4, role: markers, filename: assets/KR6v0416_004.markers.yaml, hash: 'sha256:992de7695f697bae07366c86551326c50c58710892531bcbd7a1398d7c0bacb4'}
+  - {seq: 5, role: markers, filename: assets/KR6v0416_005.markers.yaml, hash: 'sha256:b05a08fb10ba58bd099147827d055b8a48b102e796870f0cfa7db0d5d4378c69'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR6v0416_B_001-juan-start
+    span:
+    - body
+    - 0
+    - 1116
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR6v0416_B_001-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 原書目次
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0416_B_002-juan-start
+    span:
+    - body
+    - 0
+    - 12781
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0416_B_002-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 房山雲居寺石經說明
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0416_B_002-mulu-2
+    span:
+    - body
+    - 7
+    - 7
+  label: 前文
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0416_B_002-mulu-3
+    span:
+    - body
+    - 160
+    - 160
+  label: 石經刻造沿革
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0416_B_002-mulu-4
+    span:
+    - body
+    - 166
+    - 166
+  label: 前文
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0416_B_002-mulu-5
+    span:
+    - body
+    - 1861
+    - 1861
+  label: 第一個時期——隋唐
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0416_B_002-mulu-6
+    span:
+    - body
+    - 4658
+    - 4658
+  label: 第二個時期——遼
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0416_B_002-mulu-7
+    span:
+    - body
+    - 6495
+    - 6495
+  label: 第三個時期——金元
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0416_B_002-mulu-8
+    span:
+    - body
+    - 7289
+    - 7289
+  label: 第四個時期——明
+  type: mulu
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR6v0416_B_002-mulu-9
+    span:
+    - body
+    - 8242
+    - 8242
+  label: 石經的整理和研究
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-juan-start
+    span:
+    - body
+    - 0
+    - 962
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 圖版
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-2
+    span:
+    - body
+    - 2
+    - 2
+  label: 一　唐刻　貞觀二年靜琬題刻
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-3
+    span:
+    - body
+    - 13
+    - 13
+  label: 二　唐刻　靜琬涅槃經堂題刻
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-4
+    span:
+    - body
+    - 24
+    - 24
+  label: 三　唐刻　貞觀八年靜琬題刻
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-5
+    span:
+    - body
+    - 35
+    - 35
+  label: 四　唐刻　總章二年玄導刻經題記
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-6
+    span:
+    - body
+    - 48
+    - 48
+  label: 五　唐刻　大唐雲居寺石經堂碑
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-7
+    span:
+    - body
+    - 60
+    - 60
+  label: 六　唐刻　大方廣佛華嚴經世間淨眼品第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-8
+    span:
+    - body
+    - 77
+    - 77
+  label: 七　唐刻　妙法蓮華經序品第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-9
+    span:
+    - body
+    - 89
+    - 89
+  label: 八　唐刻　大般泥洹經序品第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-10
+    span:
+    - body
+    - 101
+    - 101
+  label: 九　唐刻　般若波羅蜜多心經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-11
+    span:
+    - body
+    - 112
+    - 112
+  label: 一〇　唐刻　四分戒本、心經、觀世音經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-12
+    span:
+    - body
+    - 125
+    - 125
+  label: 一一　唐刻　勝天王般若經卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-13
+    span:
+    - body
+    - 138
+    - 138
+  label: 一二　唐刻　勝天王般若經卷第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-14
+    span:
+    - body
+    - 151
+    - 151
+  label: 一三　唐刻　大乘大集地藏十輪經序、序品第一、碑側題記
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-15
+    span:
+    - body
+    - 173
+    - 173
+  label: 一四　唐刻　摩訶般若波羅蜜經知識品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-16
+    span:
+    - body
+    - 188
+    - 188
+  label: 一五　唐刻　思益梵天問經卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-17
+    span:
+    - body
+    - 201
+    - 201
+  label: 一六　唐刻　佛地經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-18
+    span:
+    - body
+    - 208
+    - 208
+  label: 一七　唐刻　金剛經、妙法蓮華經觀世音菩薩普門品第二十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-19
+    span:
+    - body
+    - 232
+    - 232
+  label: 一八　唐刻　佛說阿彌陀經、大通方廣懺悔滅罪莊嚴成佛經卷中
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-20
+    span:
+    - body
+    - 257
+    - 257
+  label: 一九　唐刻　大方廣佛花嚴經卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-21
+    span:
+    - body
+    - 271
+    - 271
+  label: 二〇　唐刻　佛說藥師經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-22
+    span:
+    - body
+    - 279
+    - 279
+  label: 二一　唐刻　佛說造立形像福報經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-23
+    span:
+    - body
+    - 292
+    - 292
+  label: 二二　唐刻　佛說恒水流樹經、摩達國王經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-24
+    span:
+    - body
+    - 308
+    - 308
+  label: 二三　唐刻　梵網經盧舍那佛所說心地品第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-25
+    span:
+    - body
+    - 326
+    - 326
+  label: 二四　唐刻　梵網經盧舍那佛所說心地品第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-26
+    span:
+    - body
+    - 344
+    - 344
+  label: 二五　唐刻　梵網經盧舍那佛所說心地品第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-27
+    span:
+    - body
+    - 362
+    - 362
+  label: 二六　唐刻　正法念經卷第七十
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-28
+    span:
+    - body
+    - 374
+    - 374
+  label: 二七　唐刻　大方等大集經卷第三十
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-29
+    span:
+    - body
+    - 388
+    - 388
+  label: 二八　唐刻　大般若波羅蜜多經卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-30
+    span:
+    - body
+    - 403
+    - 403
+  label: 二九　唐刻　大般若波羅蜜多經卷第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-31
+    span:
+    - body
+    - 418
+    - 418
+  label: 三〇　唐刻　大般若波羅蜜多經卷第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-32
+    span:
+    - body
+    - 432
+    - 432
+  label: 三一　唐刻　妙法蓮華經序品、方便品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-33
+    span:
+    - body
+    - 446
+    - 446
+  label: 三二　唐刻　妙法蓮華經方便品、譬喻品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-34
+    span:
+    - body
+    - 461
+    - 461
+  label: 三三　唐刻　妙法蓮華經化城喻品、五百弟子受記品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-35
+    span:
+    - body
+    - 481
+    - 481
+  label: 三四　唐刻　妙法蓮華經見寶塔品、勸持品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-36
+    span:
+    - body
+    - 497
+    - 497
+  label: 三五　唐刻　大般若波羅蜜多經卷第三百五十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-37
+    span:
+    - body
+    - 516
+    - 516
+  label: 三六　唐刻　大般若波羅蜜多經卷第三百六十
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-38
+    span:
+    - body
+    - 534
+    - 534
+  label: 三七　唐刻　大般若波羅蜜多經卷第四百三十九
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-39
+    span:
+    - body
+    - 553
+    - 553
+  label: 三八　唐刻　大般若波羅蜜多經卷第四百四十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-40
+    span:
+    - body
+    - 572
+    - 572
+  label: 三九　唐刻　金光明最勝王經卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-41
+    span:
+    - body
+    - 586
+    - 586
+  label: 四〇　唐刻　金光明最勝王經卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-42
+    span:
+    - body
+    - 599
+    - 599
+  label: 四一　唐刻　大佛灌頂經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-43
+    span:
+    - body
+    - 608
+    - 608
+  label: 四二　唐刻　大佛灌頂經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-44
+    span:
+    - body
+    - 617
+    - 617
+  label: 四三　唐刻　盧至長者因緣經一卷并贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-45
+    span:
+    - body
+    - 632
+    - 632
+  label: 四四　唐刻　善恭敬經、勝光天子說王法經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-46
+    span:
+    - body
+    - 648
+    - 648
+  label: 四五　唐刻　善恭敬經、勝光天子說王法經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-47
+    span:
+    - body
+    - 664
+    - 664
+  label: 四六　唐刻　瓶沙王五願經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-48
+    span:
+    - body
+    - 674
+    - 674
+  label: 四七　唐刻　瓶沙王五願經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-49
+    span:
+    - body
+    - 684
+    - 684
+  label: 四八　唐刻　藥師琉璃光如來本願功德經、造塔功德經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-50
+    span:
+    - body
+    - 705
+    - 705
+  label: 四九　唐刻　藥師琉璃光如來本願功德經、造塔功德經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-51
+    span:
+    - body
+    - 726
+    - 726
+  label: 五〇　遼刻　大般若波羅蜜多經卷第五百五十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-52
+    span:
+    - body
+    - 744
+    - 744
+  label: 五一　遼刻　善思童子經卷下
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-53
+    span:
+    - body
+    - 755
+    - 755
+  label: 五二　遼刻　善思童子經卷下
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-54
+    span:
+    - body
+    - 766
+    - 766
+  label: 五三　遼刻　持世經卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-55
+    span:
+    - body
+    - 776
+    - 776
+  label: 五四　遼刻　賢劫經卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-56
+    span:
+    - body
+    - 786
+    - 786
+  label: 五五　遼刻　賢劫經卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-57
+    span:
+    - body
+    - 796
+    - 796
+  label: 五六　遼刻　大方等陀羅尼一本
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-58
+    span:
+    - body
+    - 808
+    - 808
+  label: 五七　遼刻　發菩提心戒一本
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-59
+    span:
+    - body
+    - 819
+    - 819
+  label: 五八　遼刻　清淨觀世音菩薩普賢陀羅尼經
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-60
+    span:
+    - body
+    - 836
+    - 836
+  label: 五九　金刻　底哩三昧耶不動使者念誦品
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-61
+    span:
+    - body
+    - 852
+    - 852
+  label: 六〇　金刻　釋教最上乘秘密藏陀羅尼集序
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-62
+    span:
+    - body
+    - 868
+    - 868
+  label: 六一　金刻　釋教最上乘秘密藏陀羅尼集序
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-63
+    span:
+    - body
+    - 885
+    - 885
+  label: 六二　金刻　釋教最上乘秘密藏陀羅尼集卷第三十
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-64
+    span:
+    - body
+    - 905
+    - 905
+  label: 六三　金刻　大藏教諸佛菩薩名號集序
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-65
+    span:
+    - body
+    - 920
+    - 920
+  label: 六四　金刻　大藏教諸佛菩薩名號集序
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-66
+    span:
+    - body
+    - 935
+    - 935
+  label: 六五　明刻　法寶壇經贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR6v0416_B_003-mulu-67
+    span:
+    - body
+    - 944
+    - 944
+  label: 六六　明刻　大方廣佛華嚴經卷三十六、三十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-juan-start
+    span:
+    - body
+    - 0
+    - 11484
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 圖版說明
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-2
+    span:
+    - body
+    - 4
+    - 4
+  label: 一　唐刻　貞觀二年靜琬題刻
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-3
+    span:
+    - body
+    - 208
+    - 208
+  label: 二　唐刻　靜琬涅槃經堂題刻
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-4
+    span:
+    - body
+    - 347
+    - 347
+  label: 三　唐刻　貞觀八年靜琬題刻
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-5
+    span:
+    - body
+    - 432
+    - 432
+  label: 四　唐刻　總章二年玄導刻經題記
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-6
+    span:
+    - body
+    - 544
+    - 544
+  label: 五　唐刻　大唐雲居寺石經堂碑
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-7
+    span:
+    - body
+    - 1639
+    - 1639
+  label: 六　唐刻　大方廣佛華嚴經世間淨眼品第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-8
+    span:
+    - body
+    - 1788
+    - 1788
+  label: 七　唐刻　妙法蓮華經序品第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-9
+    span:
+    - body
+    - 1855
+    - 1855
+  label: 八　唐刻大般泥洹經序品第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-10
+    span:
+    - body
+    - 1924
+    - 1924
+  label: 九　唐刻　般若波羅蜜多心經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-11
+    span:
+    - body
+    - 1995
+    - 1995
+  label: 一〇　唐刻　四分戒本、心經、觀世音經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-12
+    span:
+    - body
+    - 2205
+    - 2205
+  label: 一一　唐刻　勝天王般若經卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-13
+    span:
+    - body
+    - 2228
+    - 2228
+  label: 一二　唐刻　勝天王般若經卷第七
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-14
+    span:
+    - body
+    - 2569
+    - 2569
+  label: 一三　唐刻　大乘大集地藏十輪經序、序品第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-15
+    span:
+    - body
+    - 2937
+    - 2937
+  label: 一四　唐刻　摩訶般若波羅蜜多經知識品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-16
+    span:
+    - body
+    - 3095
+    - 3095
+  label: 一五　唐刻　思益梵天問經卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-17
+    span:
+    - body
+    - 3218
+    - 3218
+  label: 一六　唐刻　佛地經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-18
+    span:
+    - body
+    - 3317
+    - 3317
+  label: 一七　唐刻　金剛經、妙法蓮華經觀世音菩薩普門品第二十五
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-19
+    span:
+    - body
+    - 3566
+    - 3566
+  label: 一八　唐刻　佛說阿彌陀經、大通方廣懺悔滅罪莊嚴成佛經卷中
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-20
+    span:
+    - body
+    - 4004
+    - 4004
+  label: 一九　唐刻　大方廣佛花嚴經卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-21
+    span:
+    - body
+    - 4383
+    - 4383
+  label: 二〇　唐刻　佛說藥師經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-22
+    span:
+    - body
+    - 4685
+    - 4685
+  label: 二一　唐刻　佛說造立形像福報經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-23
+    span:
+    - body
+    - 4808
+    - 4808
+  label: 二二　唐刻　佛說恒水流樹經、摩達國王經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-24
+    span:
+    - body
+    - 5030
+    - 5030
+  label: 二三、二四、二五　唐刻　梵網經盧舍那佛所說心地品第十
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-25
+    span:
+    - body
+    - 5520
+    - 5520
+  label: 二六　唐刻　正法念經卷第七十
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-26
+    span:
+    - body
+    - 5993
+    - 5993
+  label: 二七　唐刻　大方等大集經卷第三十
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-27
+    span:
+    - body
+    - 6333
+    - 6333
+  label: 二八、二九　唐刻　大般若波羅蜜多經卷第一、卷第二
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-28
+    span:
+    - body
+    - 6362
+    - 6362
+  label: 三〇　唐刻　大般若波羅蜜多經卷第九
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-29
+    span:
+    - body
+    - 6527
+    - 6527
+  label: 三一　唐刻　妙法蓮華經序品、方便品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-30
+    span:
+    - body
+    - 6551
+    - 6551
+  label: 三二　唐刻　妙法蓮華經方便品、譬喻品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-31
+    span:
+    - body
+    - 6575
+    - 6575
+  label: 三三　唐刻　妙法蓮華經化城喻品、五百弟子受記品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-32
+    span:
+    - body
+    - 6603
+    - 6603
+  label: 三四　唐刻　妙法蓮華經見寶塔品、勸持品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-33
+    span:
+    - body
+    - 6696
+    - 6696
+  label: 三五、三六　唐刻　大般若波羅蜜多經卷第三百五十九、三百六十
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-34
+    span:
+    - body
+    - 6728
+    - 6728
+  label: 三七、三八　唐刻　大般若波羅蜜多經卷第四百三十九、四百四十二
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-35
+    span:
+    - body
+    - 7068
+    - 7068
+  label: 三九、四〇　唐刻　金光明最勝王經卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-36
+    span:
+    - body
+    - 7379
+    - 7379
+  label: 四一、四二　唐刻　大佛灌頂經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-37
+    span:
+    - body
+    - 7589
+    - 7589
+  label: 四三　唐刻　盧至長者因緣經一卷并贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-38
+    span:
+    - body
+    - 7686
+    - 7686
+  label: 四四、四五　唐刻　善恭敬經、勝光天子說王法經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-39
+    span:
+    - body
+    - 7918
+    - 7918
+  label: 四六、四七　唐刻　瓶沙王五願經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-40
+    span:
+    - body
+    - 8089
+    - 8089
+  label: 四八、四九　唐刻　藥師琉璃光如來本願功德經、造塔功德經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-41
+    span:
+    - body
+    - 8361
+    - 8361
+  label: 五〇　遼刻　大般若波羅蜜多經卷第五百五十三
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-42
+    span:
+    - body
+    - 8550
+    - 8550
+  label: 五一、五二　遼刻　善思童子經卷下
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-43
+    span:
+    - body
+    - 9189
+    - 9189
+  label: 五三　遼刻　持世經卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-44
+    span:
+    - body
+    - 9260
+    - 9260
+  label: 五四、五五　賢劫經卷第一
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-45
+    span:
+    - body
+    - 9479
+    - 9479
+  label: 五六　遼刻　大方等陀羅尼一
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-46
+    span:
+    - body
+    - 9643
+    - 9643
+  label: 五七　遼刻　發菩提心戒一本
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-47
+    span:
+    - body
+    - 10030
+    - 10030
+  label: 五八　遼刻　清淨觀世音菩薩普賢陀羅尼經
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-48
+    span:
+    - body
+    - 10167
+    - 10167
+  label: 五九　金刻　底哩三昧耶不動使者念誦品
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-49
+    span:
+    - body
+    - 10326
+    - 10326
+  label: 六〇、六一、六二　金刻　釋教最上乘秘密藏陀羅尼集序、卷第三十
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-50
+    span:
+    - body
+    - 10655
+    - 10655
+  label: 六三、六四　金刻　大藏教諸佛菩薩名號集序
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-51
+    span:
+    - body
+    - 11054
+    - 11054
+  label: 六五　明刻　法寶壇經贊
+  type: mulu
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR6v0416_B_004-mulu-52
+    span:
+    - body
+    - 11304
+    - 11304
+  label: 六六　明刻　大方廣佛華嚴經卷三十六、三十七
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0416_B_005-juan-start
+    span:
+    - body
+    - 0
+    - 22047
+  label: ''
+  type: juan
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0416_B_005-mulu-1
+    span:
+    - body
+    - 0
+    - 0
+  label: 房山雲居寺石經簡目
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0416_B_005-mulu-2
+    span:
+    - body
+    - 9
+    - 9
+  label: 簡目
+  type: mulu
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR6v0416_B_005-mulu-3
+    span:
+    - body
+    - 21905
+    - 21905
+  label: 附記
+  type: mulu
+  level: 1
+hash: sha256:466eef39b01bb617eff9a731cdd81dbe47beafe6ff34eed7f1f7450e1aa65689
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
